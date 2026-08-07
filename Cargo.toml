@@ -1,0 +1,23 @@
+[package]
+name = "glavo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.8" }
+vte4 = "0.7"
+dirs = "5.0"
+regex = "1.10"
+
+[package.metadata.deb]
+maintainer = "Giti Adrescor <giti@local>"
+copyright = "2026, Giti Adrescor"
+extended-description = "Minimalist Liquid Glass VTE Terminal with smart T9 completion"
+section = "utils"
+priority = "optional"
+depends = "libc6, libgtk-4-1, libvte-2.91-gtk4-4, hicolor-icon-theme"
+assets = [
+    ["target/release/glavo", "usr/bin/", "755"],
+    ["glavo.desktop", "usr/share/applications/", "644"],
+    ["glavo.png", "usr/share/icons/hicolor/256x256/apps/", "644"],
+]
