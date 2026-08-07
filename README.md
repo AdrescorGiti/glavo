@@ -1,4 +1,5 @@
-# glavo
+# Glavo
+
 **Glavo** is a minimalist and stylish Linux terminal featuring a Liquid Glass effect, built in Rust using the GTK4 graphical framework and the VTE4 engine.
 
 ### Key Features:
