@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Glavo
+Comment=Minimalist Liquid Glass Terminal
+Exec=glavo
+Icon=glavo
+Terminal=false
+Type=Application
+Categories=System;TerminalEmulator;Utility;
